@@ -23,6 +23,12 @@ DOMAIN-SUFFIX,1lou.me
 DOMAIN-SUFFIX,hlbdy1.com
 DOMAIN-SUFFIX,huangguoai.com
 
+# Linux.do
+DOMAIN-SUFFIX,linux.do
+DOMAIN-SUFFIX,ldstatic.com
+DOMAIN-SUFFIX,idcflare.com
+DOMAIN-SUFFIX,linuxdo.org
+DOMAIN,challenges.cloudflare.com
 
 
 
